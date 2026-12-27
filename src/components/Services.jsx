@@ -97,11 +97,13 @@ export default function Services({ selectedServiceIds, onToggleEstimateService }
                   whileHover={{ y: -4 }}
                   className="group flex flex-col rounded-3xl bg-white border border-[#F0E2E5] shadow-[0_10px_30px_-15px_rgba(30,41,59,0.08)] hover:shadow-[0_20px_40px_-18px_rgba(200,125,135,0.28)] hover:border-[#E3C1C8] transition-shadow overflow-hidden"
                 >
-                  <div className="relative h-48 overflow-hidden bg-[#FFF7F9]">
+                  <div className="relative aspect-[4/3] overflow-hidden bg-[#FFF0F3]">
                     <SafeImage
                       src={service.image}
                       alt={service.name}
                       loading="lazy"
+                      decoding="async"
+                      containerClassName="w-full h-full"
                       className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500"
                     />
                     <div className="absolute inset-0 bg-gradient-to-t from-[#1E293B]/20 via-transparent to-transparent" />

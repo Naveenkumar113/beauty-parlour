@@ -118,11 +118,13 @@ export default function Lookbook() {
                 onClick={() => setSelectedIndex(idx)}
                 className="group relative text-left rounded-3xl overflow-hidden bg-[#FFF7F9] border border-[#EFE1E4] shadow-xs hover:shadow-[0_20px_40px_-20px_rgba(200,125,135,0.38)] transition-shadow cursor-pointer focus:outline-none focus:ring-2 focus:ring-[#C87D87]"
               >
-                <div className="aspect-[3/4] overflow-hidden bg-[#FFF7F9]">
+                <div className="aspect-[4/5] overflow-hidden bg-[#FFF0F3]">
                   <SafeImage
                     src={item.image}
                     alt={item.title}
                     loading="lazy"
+                    decoding="async"
+                    containerClassName="w-full h-full"
                     className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500"
                   />
                 </div>
@@ -182,11 +184,13 @@ export default function Lookbook() {
                 <X className="w-5 h-5" />
               </button>
 
-              <div className="md:col-span-7 bg-[#FFF7F9] relative max-h-[60vh] md:max-h-[78vh] overflow-hidden">
+              <div className="md:col-span-7 bg-[#FFF0F3] relative aspect-[4/5] max-h-[60vh] md:max-h-[78vh] overflow-hidden">
                 <SafeImage
                   src={activeItem.image}
                   alt={activeItem.title}
                   loading="eager"
+                  decoding="sync"
+                  containerClassName="w-full h-full"
                   className="w-full h-full object-cover object-top"
                 />
               </div>

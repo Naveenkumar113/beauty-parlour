@@ -25,8 +25,8 @@ export default function Hero() {
     offset: ['start start', 'end start'],
   });
 
-  const imageY = useTransform(scrollYProgress, [0, 1], [0, 44]);
-  const imageScale = useTransform(scrollYProgress, [0, 1], [1, 1.07]);
+  const imageY = useTransform(scrollYProgress, [0, 1], [0, 36]);
+  const imageScale = useTransform(scrollYProgress, [0, 1], [1, 1.06]);
 
   const demoWhatsAppText =
     "[Demo Inquiry] Hi, I'm testing the Bridal & Beauty Demo website. I'd like to enquire about booking an appointment or bridal package.";
@@ -53,22 +53,24 @@ export default function Hero() {
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-5 lg:gap-12 items-center">
-          {/* Mobile-First Image Card: Visible immediately above the fold on 360px-430px mobile */}
+          {/* Mobile-First Hero Visual: Immediate visibility (no opacity:0 gate) & explicit aspect-ratio */}
           <div className="lg:col-span-6 lg:order-2">
-            <motion.div
-              initial={{ opacity: 0, y: 16 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
-              className="relative mx-auto max-w-md lg:max-w-none"
-            >
-              <div className="relative rounded-[24px] sm:rounded-[34px] overflow-hidden shadow-[0_24px_60px_-20px_rgba(200,125,135,0.34)] border border-[#EED8DC] bg-[#FFF7F9]">
-                <motion.div style={{ y: imageY, scale: imageScale }} className="will-change-transform">
+            <div className="relative mx-auto max-w-md lg:max-w-none">
+              <div className="relative rounded-[24px] sm:rounded-[34px] overflow-hidden shadow-[0_24px_60px_-20px_rgba(200,125,135,0.34)] border border-[#EED8DC] bg-[#FFF0F3] aspect-[4/3] sm:aspect-[4/4] lg:aspect-[4/5]">
+                <motion.div
+                  style={{ y: imageY, scale: imageScale }}
+                  className="w-full h-full will-change-transform"
+                >
                   <SafeImage
-                    src="/images/hero-bridal.jpg"
+                    src="/images/hero-bridal.webp"
                     alt="Softly lit, smiling South Indian bride in a silk saree with natural glow makeup"
+                    width={864}
+                    height={1152}
                     loading="eager"
+                    decoding="sync"
                     fetchPriority="high"
-                    className="w-full h-[220px] sm:h-[360px] lg:h-[550px] object-cover object-top"
+                    containerClassName="w-full h-full"
+                    className="w-full h-full object-cover object-top"
                   />
                 </motion.div>
 
@@ -96,17 +98,12 @@ export default function Hero() {
                   </span>
                 </div>
               </div>
-            </motion.div>
+            </div>
           </div>
 
-          {/* Left Copy Column */}
+          {/* Left Copy Column (visible immediately on first paint) */}
           <div className="lg:col-span-6 lg:order-1">
-            <motion.div
-              initial={{ opacity: 0, y: 16 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.55, ease: [0.22, 1, 0.36, 1] }}
-            >
-              {/* Subheading / Location Trust Pill */}
+            <div>
               <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-[#EED6DB] shadow-xs mb-3 sm:mb-5">
                 <Sparkles className="w-3.5 h-3.5 text-[#D4A373] shrink-0" />
                 <span className="text-xs sm:text-[13px] font-semibold text-[#9A5B64]">
@@ -126,7 +123,7 @@ export default function Hero() {
                 calming skin rituals, glossy hair styling, and breathable HD bridal looks.
               </p>
 
-              {/* CTAs (44px+ touch targets) */}
+              {/* CTAs */}
               <div className="mt-5 sm:mt-8 flex flex-col sm:flex-row items-stretch sm:items-center gap-3 sm:gap-4">
                 <a
                   href={whatsappUrl}
@@ -166,7 +163,7 @@ export default function Hero() {
                   );
                 })}
               </div>
-            </motion.div>
+            </div>
           </div>
         </div>
       </div>

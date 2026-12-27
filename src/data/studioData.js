@@ -12,7 +12,7 @@ export const DAILY_SERVICES = [
     durationMins: 15,
     durationLabel: '15 mins',
     desc: 'Gentle organic cotton thread shaping finished with soothing rosewater and aloe mist.',
-    image: '/images/facial-care.jpg',
+    image: '/images/facial-care.webp',
     popular: false,
   },
   {
@@ -22,7 +22,7 @@ export const DAILY_SERVICES = [
     durationMins: 60,
     durationLabel: '60 mins',
     desc: 'Deep vortex pore cleansing, hyaluronic infusion, and LED glow therapy for instant radiance.',
-    image: '/images/facial-care.jpg',
+    image: '/images/facial-care.webp',
     popular: true,
   },
   {
@@ -32,7 +32,7 @@ export const DAILY_SERVICES = [
     durationMins: 45,
     durationLabel: '45 mins',
     desc: 'Steam hydration mask, scalp acupressure massage, and frizz-control serum finish.',
-    image: '/images/hair-styling.jpg',
+    image: '/images/hair-styling.webp',
     popular: false,
   },
   {
@@ -42,7 +42,7 @@ export const DAILY_SERVICES = [
     durationMins: 60,
     durationLabel: '60 mins',
     desc: 'Exfoliating rose-petal soak, cuticle care, heel smoothing, and breathable gel polish.',
-    image: '/images/mehendi-hands.jpg',
+    image: '/images/mehendi-hands.webp',
     popular: false,
   },
   {
@@ -52,7 +52,7 @@ export const DAILY_SERVICES = [
     durationMins: 40,
     durationLabel: '40 mins',
     desc: 'Low-temperature Italian liposoluble wax paired with post-wax calming chamomile oil.',
-    image: '/images/facial-care.jpg',
+    image: '/images/facial-care.webp',
     popular: false,
   },
   {
@@ -62,7 +62,7 @@ export const DAILY_SERVICES = [
     durationMins: 30,
     durationLabel: '30 mins',
     desc: 'Gently evens out Chennai sun tan without harsh bleaching—safe for sensitive skin.',
-    image: '/images/lookbook-4.jpg',
+    image: '/images/lookbook-4.webp',
     popular: false,
   },
 ];
@@ -75,7 +75,7 @@ export const BRIDAL_SERVICES = [
     durationMins: 150,
     durationLabel: '2.5 hrs',
     desc: 'Skin-true luminous HD base, waterproof eye definition, lashes, and touch-up kit.',
-    image: '/images/lookbook-3.jpg',
+    image: '/images/lookbook-3.webp',
     popular: true,
   },
   {
@@ -85,7 +85,7 @@ export const BRIDAL_SERVICES = [
     durationMins: 165,
     durationLabel: '2 hrs 45 mins',
     desc: 'Featherlight silicon airbrush finish engineered to last 16+ hours through ceremony heat.',
-    image: '/images/lookbook-2.jpg',
+    image: '/images/lookbook-2.webp',
     popular: true,
   },
   {
@@ -95,7 +95,7 @@ export const BRIDAL_SERVICES = [
     durationMins: 45,
     durationLabel: '45 mins',
     desc: 'Crisp box-pleat ironing, secure pinwork, and temple-jewelry placement for effortless grace.',
-    image: '/images/hero-bridal.jpg',
+    image: '/images/hero-bridal.webp',
     popular: false,
   },
   {
@@ -105,7 +105,7 @@ export const BRIDAL_SERVICES = [
     durationMins: 180,
     durationLabel: '3 hrs',
     desc: '100% chemical-free lotus and mandala bridal motifs crafted for a rich mahogany stain.',
-    image: '/images/mehendi-hands.jpg',
+    image: '/images/mehendi-hands.webp',
     popular: false,
   },
   {
@@ -115,7 +115,7 @@ export const BRIDAL_SERVICES = [
     durationMins: 90,
     durationLabel: '1.5 hrs',
     desc: 'Preview your exact shade match, eye look, and jasmine hairdo before booking your event.',
-    image: '/images/lookbook-1.jpg',
+    image: '/images/lookbook-1.webp',
     popular: false,
   },
 ];
@@ -138,7 +138,7 @@ export const LOOKBOOK_ITEMS = [
     categoryLabel: 'Bridal',
     title: 'Ivory Kanjeevaram Muhurtham Look',
     caption: 'Natural radiant skin finish, temple gold styling & fresh jasmine bun.',
-    image: '/images/hero-bridal.jpg',
+    image: '/images/hero-bridal.webp',
   },
   {
     id: 'lb-1',
@@ -146,7 +146,7 @@ export const LOOKBOOK_ITEMS = [
     categoryLabel: 'Engagement',
     title: 'Pastel Rose Engagement Glow',
     caption: 'Soft dewy HD base with pearl accents & soft romantic curls.',
-    image: '/images/lookbook-1.jpg',
+    image: '/images/lookbook-1.webp',
   },
   {
     id: 'lb-2',
@@ -154,7 +154,7 @@ export const LOOKBOOK_ITEMS = [
     categoryLabel: 'Bridal',
     title: 'Champagne Reception Airbrush',
     caption: 'Luminous 16-hour airbrush finish with soft rose lip & glossy waves.',
-    image: '/images/lookbook-2.jpg',
+    image: '/images/lookbook-2.webp',
   },
   {
     id: 'lb-3',
@@ -162,7 +162,7 @@ export const LOOKBOOK_ITEMS = [
     categoryLabel: 'Bridal',
     title: 'Classic HD Kohl & Gold Bride',
     caption: 'Sweat-proof HD complexion with softly defined traditional eyes.',
-    image: '/images/lookbook-3.jpg',
+    image: '/images/lookbook-3.webp',
   },
   {
     id: 'lb-4',
@@ -170,7 +170,7 @@ export const LOOKBOOK_ITEMS = [
     categoryLabel: 'Party',
     title: 'Sunlit Peach Organza Party Look',
     caption: 'Lightweight breathable glam for receptions, sangeet & festive evenings.',
-    image: '/images/lookbook-4.jpg',
+    image: '/images/lookbook-4.webp',
   },
   {
     id: 'lb-hair',
@@ -178,7 +178,7 @@ export const LOOKBOOK_ITEMS = [
     categoryLabel: 'Hair & Skin',
     title: 'Glossy Curls & Fresh Jasmine',
     caption: 'Keratin-smooth waves woven with fragrant jasmine strands.',
-    image: '/images/hair-styling.jpg',
+    image: '/images/hair-styling.webp',
   },
   {
     id: 'lb-facial',
@@ -186,7 +186,7 @@ export const LOOKBOOK_ITEMS = [
     categoryLabel: 'Hair & Skin',
     title: 'Pre-Bridal Hydra Glow Ritual',
     caption: 'Calm, hygienic white-room skincare prep before your big day.',
-    image: '/images/facial-care.jpg',
+    image: '/images/facial-care.webp',
   },
   {
     id: 'lb-mehendi',
@@ -194,7 +194,7 @@ export const LOOKBOOK_ITEMS = [
     categoryLabel: 'Bridal',
     title: 'Lotus Mandala Bridal Mehendi',
     caption: 'Organic henna artistry crafted in crisp detail for dark natural stain.',
-    image: '/images/mehendi-hands.jpg',
+    image: '/images/mehendi-hands.webp',
   },
 ];
 
